@@ -68,7 +68,7 @@ The following command line runs this application:
 ```
 $ cd <path to CortexJDK repository>
 $ ant
-$ java -jar dist/cortexjdk.jar Join -g graph1.ctx -g graph2.ctx -g graph3.ctx -o graph_joined.ctx
+$ java -jar dist/cortexjdk.jar Join -g graph1.ctx -g graph2.ctx -o graph_joined.ctx
 ```
 
 # Example 2 (Contig), annotated and explained
