@@ -1,4 +1,4 @@
-# Introduction to CortexJDK
+# A brief introduction to CortexJDK
 
 
 ## What is CortexJDK?
