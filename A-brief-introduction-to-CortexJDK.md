@@ -1,7 +1,4 @@
-# A brief introduction to CortexJDK
-
-
-## What is CortexJDK?
+# What is CortexJDK?
 
 CortexJDK is a Java class library for the fast and low-memory inspection, manipulation, and traversal of multi-sample de Bruijn genome graphs and connectivity information in the Cortex/McCortex formats (.ctx and .ctp.gz).
 
@@ -16,11 +13,11 @@ CortexJDK enables a developer to do many graph-related tasks, including:
 * align k-mers and contigs back to reference sequences
 
 
-## Design
+# Design
 
 CortexJDK is heavily inspired by htsjdk and the GATK in its design; it can be used both as a class library or as a framework for writing new graph-based applications.  Substantial effort has been applied to make routine tasks as easy as possible for the developer while the library takes care of the heavy lifting behind the scenes.
 
-## Example 1 (Join), annotated and explained
+# Example 1 (Join), annotated and explained
 
 Below is the entire code (sans imports) listing for a console program that takes N lexicographically-sorted graphs and outputs a merged graph.  It is just 15 lines of code: 10 lines of boilerplate and 5 additional lines to do the actual work.
 
@@ -74,7 +71,7 @@ $ ant
 $ java -jar dist/cortexjdk.jar Join -g graph1.ctx -g graph2.ctx -g graph3.ctx -o graph_joined.ctx
 ```
 
-## Example 2 (Contig), annotated and explained
+# Example 2 (Contig), annotated and explained
 
 CortexJDK makes traversals on the graphs straightforward as well.  The following short program extracts a contig seeded by a single k-mer from all colors of a graph.
 
